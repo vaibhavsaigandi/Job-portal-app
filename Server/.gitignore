@@ -1,0 +1,25 @@
+# server/.gitignore
+
+# Dependencies
+/node_modules
+
+# Environment Variables File - VERY IMPORTANT!
+.env
+
+# Production
+/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other
+.DS_Store
+
+
+# //CLOUDINARY_CLOUD_NAME: This is the unique identifier for your Cloudinary instance.
+# CLOUDINARY_API_KEY: This is your public identifier, used to tell Cloudinary which account is making a request.
+# CLOUDINARY_API_SECRET: This is your private key. Treat it like a password. It will be used by your backend server to create secure signatures, proving that your requests are authentic.
